@@ -273,6 +273,111 @@
         .coast-notice-card li {
             margin-bottom: 4px;
         }
+
+        /* ألوان مميزة لكل مادة مع الحفاظ على ترتيبها */
+        .subjects-list > .subject-item:nth-child(6n+1) { border-color: #b8d8f5; }
+        .subjects-list > .subject-item:nth-child(6n+1) > .subject-header { background: #edf6ff; color: #23639a; }
+        .subjects-list > .subject-item:nth-child(6n+1) > .subject-header i,
+        .subjects-list > .subject-item:nth-child(6n+1) .lesson-item a i { color: #3286c8; }
+
+        .subjects-list > .subject-item:nth-child(6n+2) { border-color: #bce8d1; }
+        .subjects-list > .subject-item:nth-child(6n+2) > .subject-header { background: #edfff5; color: #23764b; }
+        .subjects-list > .subject-item:nth-child(6n+2) > .subject-header i,
+        .subjects-list > .subject-item:nth-child(6n+2) .lesson-item a i { color: #2d9b63; }
+
+        .subjects-list > .subject-item:nth-child(6n+3) { border-color: #d8c8f5; }
+        .subjects-list > .subject-item:nth-child(6n+3) > .subject-header { background: #f5efff; color: #6842a0; }
+        .subjects-list > .subject-item:nth-child(6n+3) > .subject-header i,
+        .subjects-list > .subject-item:nth-child(6n+3) .lesson-item a i { color: #865ac5; }
+
+        .subjects-list > .subject-item:nth-child(6n+4) { border-color: #ffd6a8; }
+        .subjects-list > .subject-item:nth-child(6n+4) > .subject-header { background: #fff4e7; color: #a85b12; }
+        .subjects-list > .subject-item:nth-child(6n+4) > .subject-header i,
+        .subjects-list > .subject-item:nth-child(6n+4) .lesson-item a i { color: #e58a2b; }
+
+        .subjects-list > .subject-item:nth-child(6n+5) { border-color: #aee7e5; }
+        .subjects-list > .subject-item:nth-child(6n+5) > .subject-header { background: #eaffff; color: #187b7b; }
+        .subjects-list > .subject-item:nth-child(6n+5) > .subject-header i,
+        .subjects-list > .subject-item:nth-child(6n+5) .lesson-item a i { color: #249e9b; }
+
+        .subjects-list > .subject-item:nth-child(6n) { border-color: #f3c4d7; }
+        .subjects-list > .subject-item:nth-child(6n) > .subject-header { background: #fff0f6; color: #a83c6b; }
+        .subjects-list > .subject-item:nth-child(6n) > .subject-header i,
+        .subjects-list > .subject-item:nth-child(6n) .lesson-item a i { color: #d45b8b; }
+
+        /* بطاقة لامعة خاصة بحي القصبة - السنة الرابعة */
+        .casbah-focus-card {
+            position: relative;
+            margin: 8px auto 18px;
+            padding: 22px 20px;
+            max-width: 620px;
+            border: 2px solid #e6b84f;
+            border-radius: 18px;
+            background: linear-gradient(135deg, #fffdf2 0%, #fff3c4 45%, #fffdf8 100%);
+            box-shadow: 0 0 0 4px rgba(230,184,79,.13), 0 8px 22px rgba(177,126,24,.20);
+            text-align: center;
+            color: #58421a;
+            line-height: 1.9;
+            overflow: hidden;
+            animation: casbahGlow 2.8s ease-in-out infinite;
+        }
+        .casbah-focus-card::before {
+            content: "✦";
+            position: absolute;
+            top: 7px;
+            right: 14px;
+            color: #d6a52d;
+            font-size: 1.25rem;
+            text-shadow: 0 0 9px #fff;
+        }
+        .casbah-focus-card::after {
+            content: "✧";
+            position: absolute;
+            bottom: 5px;
+            left: 14px;
+            color: #d6a52d;
+            font-size: 1.5rem;
+            text-shadow: 0 0 9px #fff;
+        }
+        .casbah-focus-card.hidden { display: none; }
+        .casbah-focus-close {
+            position: absolute;
+            top: 9px;
+            left: 9px;
+            width: 29px;
+            height: 29px;
+            border: 0;
+            border-radius: 50%;
+            background: #f6df9b;
+            color: #805b12;
+            font-size: 1.2rem;
+            font-weight: 900;
+            cursor: pointer;
+        }
+        .casbah-focus-title {
+            margin: 0 0 9px;
+            color: #a66c08;
+            font-size: 1.12rem;
+            font-weight: 900;
+        }
+        .casbah-focus-card p { margin: 0; font-weight: 800; }
+        .casbah-year {
+            display: inline-block;
+            margin: 8px 4px 0;
+            color: #d71920;
+            font-size: 2.15rem;
+            line-height: 1.2;
+            font-weight: 900;
+            text-shadow: 0 2px 0 #fff, 0 3px 8px rgba(180,0,0,.18);
+        }
+        @keyframes casbahGlow {
+            0%, 100% { box-shadow: 0 0 0 4px rgba(230,184,79,.13), 0 8px 22px rgba(177,126,24,.18); }
+            50% { box-shadow: 0 0 0 5px rgba(230,184,79,.22), 0 8px 28px rgba(177,126,24,.32); }
+        }
+        @media (prefers-reduced-motion: reduce) {
+            .casbah-focus-card { animation: none; }
+        }
+
     </style>
 </head>
 <body>
@@ -468,7 +573,7 @@
                         <div class="lesson-item"><a href="https://drive.google.com/file/d/1W4xdMo8lhC6sVdjzZDAuLoAZ0GGoTZFe/view?usp=drive_link" target="_blank"><span>قسما</span><i class="fas fa-file-pdf"></i></a></div>
                         <div class="lesson-item"><a href="https://drive.google.com/file/d/1ooR8ZPX_YFVYqoAxRcv7M7Ds7V4wEAG8/view?usp=drive_link" target="_blank"><span>نشيد الابوة</span><i class="fas fa-book-open"></i></a></div>
                         <div class="lesson-item"><a href="https://drive.google.com/file/d/1ooR8ZPX_YFVYqoAxRcv7M7Ds7V4wEAG8/view?usp=drive_link" target="_blank"><span>قسما 'فيديو</span><i class="fas fa-book-open"></i></a></div>
-                        <div class="lesson-item"><a href="" target="_blank"><span>نشيد الابوة فيديو </span><i class="fas fa-book-open"></i></a></div>
+                        <div class="lesson-item"><a href="https://drive.google.com/file/d/16Uvw2tP5-FGwwtY-4g3ncqdckX-qFIkP/view?usp=drive_link" target="_blank"><span>مرحبا رمضان PDF </span><i class="fas fa-book-open"></i></a></div>
                         <div class="lesson-item"><a href="https://drive.google.com/file/d/1w3oZEmMkHGl4OcraltztjD3SINEdOap_/view?usp=drive_link" target="_blank"><span>مرحبا رمضان</span><i class="fas fa-book-open"></i></a></div>
                     </div>
                 </div>
@@ -497,7 +602,7 @@
                         <div class="lesson-item"><a href="https://drive.google.com/file/d/1zKmzVY6N9SKDzsyFjN6GVEitv44Wqdbq/view?usp=drive_link" target="_blank"><span>التقويم الهجري</span><i class="fas fa-book-open"></i></a></div>
                         <div class="lesson-item"><a href="https://drive.google.com/file/d/1fjb2sCjKoCZfcyVVjgT1pWa3Cvb7om59/view?usp=drive_link" target="_blank"><span>التاريخ المعلمي </span><i class="fas fa-book-open"></i></a></div>
                         <div class="lesson-item"><a href="https://drive.google.com/file/d/1RqRd63zkZXzslwZFBEwoSTzBM4wym04P/view?usp=drive_link" target="_blank"><span>المراحل التاريخية</span><i class="fas fa-book-open"></i></a></div>
-                        <div class="lesson-item"><a href="https://drive.google.com/file/d/1oWsm8VDrw8qnShGtve6KIN4hBnnvmW9N/view?usp=drive_link" target="_blank"><span>المراحل التاريخية 2</span><i class="fas fa-book-open"></i></a></div>
+                        <div class="lesson-item"><a href="https://drive.google.com/file/d/13fwOYJYhEnXuYmAU2X9x7DOuzxD72ZrQ/view?usp=drive_link" target="_blank"><span>المراحل التاريخية 2</span><i class="fas fa-book-open"></i></a></div>
                     </div>
                 </div>
                 <!-- التربية الإسلامية -->
@@ -531,10 +636,17 @@
                 <div class="subject-item">
                     <div class="subject-header" onclick="toggleSubject(event, this)"><span>التَّرْبِيَة المَدَنِيَّة</span><i class="fas fa-chevron-down"></i></div>
                     <div class="lessons-list">
+                        <div class="casbah-focus-card" id="casbahFocus4AP">
+                            <button type="button" class="casbah-focus-close" aria-label="إغلاق البطاقة" onclick="closeCasbahFocus(event)">&times;</button>
+                            <div class="casbah-focus-title">✦ رَكِّزْ جَيِّدًا ✦</div>
+                            <p>حَيُّ الْقَصَبَةِ تَمَّ تَصْنِيفُهُ مِنْ قِبَلِ مُنَظَّمَةِ الْيُونِسْكُو سَنَةَ</p>
+                            <span class="casbah-year">1992</span>
+                            <p>مِيلَادِيَّةً ضِمْنَ التُّرَاثِ الثَّقَافِيِّ الْعَالَمِيِّ.</p>
+                        </div>
                         <div class="lesson-item"><a href="https://drive.google.com/file/d/1ZR3K-XIB6u4PDHcDnqSgIoGGK0q8SOYy/view?usp=drive_link" target="_blank"><span>تراثنا الوطني المحلي</span><i class="fas fa-book-open"></i></a></div>
                         <div class="lesson-item"><a href="https://drive.google.com/file/d/1-rfrA-RzktbkIQC8Z0Ih53KaKMxPfPTv/view?usp=drive_link" target="_blank"><span>المعالم الاثرية في وطني</span><i class="fas fa-book-open"></i></a></div>
                         <div class="lesson-item"><a href="https://drive.google.com/file/d/1x4-V4-pcMFwzjCCTXvk4_TYF8UTPQVXi/view?usp=drive_link" target="_blank"><span>التراث المادي واالامادي</span><i class="fas fa-book-open"></i></a></div>
-                        <div class="lesson-item"><a href="https://drive.google.com/file/d/1SvkBiFLTmUK-IZUbUCnug2nuyjREKDY2/view?usp=drive_link" target="_blank"><span>حي القصبة</span><i class="fas fa-book-open"></i></a></div>
+                        <div class="lesson-item"><a href="https://drive.google.com/file/d/1orUZL1kOPCXefZz5WUieAn0j2hVl1bTB/view?usp=drive_link" target="_blank"><span>حي القصبة</span><i class="fas fa-book-open"></i></a></div>
                         <div class="lesson-item"><a href="https://drive.google.com/file/d/1kUrnu8CPAP19-HhFbffCAO5lwFvCeBjl/view?usp=drive_link" target="_blank"><span>التويزة</span><i class="fas fa-book-open"></i></a></div>
                         <div class="lesson-item"><a href="https://drive.google.com/file/d/1jGZ8lfzEyQTPUk1VRBUKewlLdOKg9RSf/view?usp=drive_link" target="_blank"><span>المحميات الطبيعية</span><i class="fas fa-book-open"></i></a></div>
                     </div>
@@ -700,6 +812,14 @@
         function closeCoastNotice(event) {
             event.stopPropagation();
             const card = document.getElementById('coastNotice5AP');
+            if (card) {
+                card.classList.add('hidden');
+            }
+        }
+
+        function closeCasbahFocus(event) {
+            event.stopPropagation();
+            const card = document.getElementById('casbahFocus4AP');
             if (card) {
                 card.classList.add('hidden');
             }
